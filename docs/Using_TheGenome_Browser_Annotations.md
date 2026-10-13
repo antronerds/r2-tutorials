@@ -19,9 +19,9 @@
     padding: 0.4em 0 0.1em 1em; border-left: 3px solid #e1e4e5; }
 </style>
 
-# R2 Genome Browser - Annotation Track Reference
+# R2 Genome Browser Annotations
 
-This document describes the annotation tracks available in the R2 genome browser. Each annotation description below includes a link to an example location in the R2 Genome Browser, with the corresponding track switched on.
+This document describes the annotations available in the R2 Genome Browser. Each annotation description below includes a link to an example location in the R2 Genome Browser, with the annotation switched on as a track.
 
 ---
 

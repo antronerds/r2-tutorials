@@ -204,10 +204,9 @@ Add annotations to the Genome Browser view
 You can add many annotations to your Genome Browser view. Don't forget to click **redraw** in the middle menu block, every time you changed annotation(s) setting(s) for it to take effect.
 
 
-Here you can find a list of many of the frequently used annotations:
-[Genome Browser Annotations](Using_TheGenome_Browser_Annotations.html)
+For what each track shows, with an example view in R2, see the {doc}`R2 Genome Browser Annotations <Using_TheGenome_Browser_Annotations>`.
 
-:::{dropdown} Click to expand to see a preview, or click on "See all..." to see all described annotations.
+:::{dropdown} Click to expand to see a preview.
 
 ## Genome Structure & Sequence Features
 
@@ -229,7 +228,7 @@ Here you can find a list of many of the frequently used annotations:
 
 :::
 
-[See all Genome Browser Annotation descriptions...](Using_TheGenome_Browser_Annotations.html)
+{doc}`See all Genome Browser Annotation descriptions... <Using_TheGenome_Browser_Annotations>`
 
 Work with multiple samples listed within a track
 ---------------
@@ -265,3 +264,8 @@ Everything described in ths chapter can be performed in the R2: genomics analysi
 
 We hope that this tutorial has been helpful, the R2 support team.
 
+```{toctree}
+:hidden:
+
+Using_TheGenome_Browser_Annotations
+```
