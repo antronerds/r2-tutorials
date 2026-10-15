@@ -1,6 +1,10 @@
 import datetime
 
-extensions = []
+extensions = ['myst_parser', 'sphinx_markdown_tables', 'sphinx_design', 'sphinx_copybutton']
+myst_enable_extensions = ["linkify", "colon_fence"]
+myst_commonmark_only = False
+myst_heading_anchors = 3
+myst_all_links_external = True
 templates_path = ['_templates']
 
 master_doc = 'index'
@@ -11,7 +15,7 @@ copyright = u'2023, R2 support team, http://r2.amc.nl - http://r2platform.com'
 author = u'R2 support team'
 
 version = datetime.date.today().strftime('%Y-%m-%d')
-release = '4.0.0'
+release = '4.0.1'
 language = None
 
 exclude_patterns = ['_build']
@@ -21,7 +25,8 @@ import sphinx_rtd_theme
 html_theme = "sphinx_rtd_theme"
 html_theme_path = [sphinx_rtd_theme.get_html_theme_path()]
 def setup(app):
-  app.add_stylesheet( "css/r2tutorials.css" )
+  app.add_css_file("css/r2tutorials.css")
+  app.add_js_file("js/r2_links.js")
 # from http://stackoverflow.com/questions/32079200/how-do-i-set-up-custom-styles-for-restructuredtext-sphinx-readthedocs-etc/32079202#32079202
 
 html_static_path = ['_static']
@@ -69,11 +74,5 @@ texinfo_documents = [
    'Miscellaneous'),
 ]
 
-from recommonmark.parser import CommonMarkParser
-
 # The suffix of source filenames.
 source_suffix = ['.rst', '.md']
-
-source_parsers = {
-	'.md': CommonMarkParser,
-}
