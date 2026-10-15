@@ -16,12 +16,13 @@
 
 ## Quick reference: supported data types
 
-R2 started out as a genomics platform but has grown into a more generic multi-omics platform. Any data type that can be represented as a matrix — with feature identifiers (genes, probes, CpG sites, variants, peaks, or similar) in rows and samples in columns — can in principle be hosted in R2. Certain data types require specific file formats and are described in the sections below.
-
+R2 started out as a genomics platform but has grown into a generic multi-omics platform. Any data type that can be represented as a matrix — with feature identifiers (genes, probes, CpG sites, variants, peaks, or similar) in rows and samples in columns — can in principle be hosted in R2. Other data types have their own specific representations. You might have a custom data format.   
+  
 The table below gives an overview of the data types covered in this chapter, together with their required file formats. Use it to navigate directly to the relevant preparation section.  
-
-**Please contact us at <r2-support@amsterdamumc.nl> if your data type is not listed here**, or you have a custom file structure. We will be happy to guide you through the options.
-
+  
+**Please contact us at <r2-support@amsterdamumc.nl> if your data type is not listed here**, or you have a custom file structure. We will be happy to guide you through the options.  
+  
+  
 | Data type | File format(s) | Paired design supported |
 |---|---|---|
 | [RNA-seq expression](#preparing-rna-sequencing-expression-data) | Count matrix, TPM/RPKM matrix | No |
