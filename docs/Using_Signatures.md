@@ -218,7 +218,7 @@ The main differences with the R2 signature score are:
 -   A gene set is only scored when its size is within a set range: 5 to 1500 genes for GSVA, and 15 to 500 genes for ssGSEA.
 -   \_up and \_down gene set couples are not combined: every gene set gets its own score.
 
-<!-- TODO Lieke: add a screenshot of the GSVA form (Figure 18) and of the resulting heatmap (Figure 19) here. -->
+<!-- TODO Lieke: add a screenshot of the GSVA form (Figure 18) and of the resulting heatmap (Figure 19) here.   -->
 
 Final remarks / future directions
 ---------------------------------
