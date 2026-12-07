@@ -31,7 +31,7 @@ You are presented with an overview of circos plots, each corresponding to a samp
 In most collections, the circos plots show the karyogram in a circular layout, fragmented in chromosomal segments. Often you will find a ring containing a cgh-like scatterplot that indicates the copy number variations (green, loss; red, gain). 
 In this collection, the lines traversing the ring represent interchromosomal and intrachromosomal rearrangements identified by discordant mate pairs from paired-end reads.  
 
-To find out more about the detailed information tables on th eright of the circos plots, we will now select one sample to look further into.
+To find out more about the detailed information tables on the right of the circos plots, we will now select one sample to look further into.
   
 
 2. You can select a subset of samples, based on metadata characteristics of the samples, by using the menu on the top.
