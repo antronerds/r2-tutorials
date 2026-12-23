@@ -16,14 +16,13 @@ author = u'R2 support team'
 
 version = datetime.date.today().strftime('%Y-%m-%d')
 release = '4.0.1'
-language = None
+language = 'en'
 
 exclude_patterns = ['_build']
 pygments_style = 'sphinx'
 
 import sphinx_rtd_theme
 html_theme = "sphinx_rtd_theme"
-html_theme_path = [sphinx_rtd_theme.get_html_theme_path()]
 def setup(app):
   app.add_css_file("css/r2tutorials.css")
   app.add_js_file("js/r2_links.js")
